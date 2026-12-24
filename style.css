@@ -1,0 +1,301 @@
+
+
+/*COULEURS ET BASE */
+
+footer{
+	background-color: #3D3028;
+	color: #F5EBDD;
+	text-align: center;
+	padding: 45px 20px;
+}
+footer h2{
+	color: #D6B58B;
+	letter-spacing:3px;
+}
+footer a{
+	display: inline-block;
+	color:white;
+	text-decoration: none;
+	margin: 15px;
+	border-bottom: 1px solid #D6B58B.
+	padding-bottom: 5px;
+}
+footer a: hover{
+	color:#D6B58B.
+}
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+}
+html{
+	scroll-behavior: smooth;
+}
+body{
+	background-color: #F8F5F0;
+	color: #39332E;
+	font-family: Georgia, serif;
+}
+
+/* MENU */
+
+header{
+	display:flex;
+	justify-content:space-between;
+	align-items: center;
+	padding: 25px 8%;
+	background-bottom: 1px solid #E8DFD3;
+}
+.logo{
+	font-size: 32px;
+	letter-spacing: 6px;
+}
+.nav{
+	display: flex;
+	gap:30px;
+}
+.nav a{
+	text-decoration: none;
+	color: #39332E;
+	font-size: 14px;
+	transition:0.3s;
+}
+.nav a:hover{
+	color: #B18B65;
+}
+/* ACCUEIL */
+.accueil{
+	min-height:80vh;
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+	padding:60px 20px;
+}
+.petit-titre{
+	color: #B18B65;
+	letter-spacing:5px;
+	font-size:11xp;
+	margin-bottom:25px;
+}
+h1{
+	font-size:clamp(40px,7vw,75px);
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:25px;
+}
+accueil p:not(.petit-titre){
+	color:#81766D;
+	margin-bottom:30px;
+}
+/* BOUTON */
+.bouton{
+	display:inline-block;
+	background: #39332E;
+	color:white;
+	padding:17px 30px;
+	text-decoration:none;
+	font-size: 12px;
+	letter-spacing:2px;
+	transition:0.3s;
+}
+.bouton:hover{
+	background:B18B65
+}
+/* SECTIONS */
+.section{
+	padding:38px;
+	text-align:center;
+}
+h2{
+	font-size:38px;
+	font-weight:normal;
+	margin-bottom:30px;
+}
+.section> p:not(.petit-titre){
+	max-width:650px;
+	margin:0 auto;
+	line-height:1.9;
+	color:#81766D;
+}
+/* CARTES PRESTATIONS */
+.cartes{
+	display:grid;
+	grid-template-columns:repeat(auto-fit, minmax(210xp, 1fr));
+	gap:25px;
+	margin-top:45px;
+}
+.carte{
+	background:#FFFFFF;
+	padding:40px 20xp;
+	border:1px solid #E8DFD3;
+	transition:0.3s;
+}
+carte:hover{
+	transform:translateY(-7px);
+	box-shadow:0 10px 25px #0000000D;
+}
+.carte h3{
+	font-size:23px;
+	font-weight:normal;
+	margin-bottom:20px;
+}
+.carte p{
+	color:#81766D;
+	margin-bottom:25px;
+	font-size:14px;
+}
+.carte strong{
+	color:#B18B65;
+	font-size:25px;
+}
+.promotion{
+	margin-top:40px !important;
+	color:#B18B65 !important;
+}
+/* CONTACT */
+.contact{
+	background: #EEE7DD;
+}
+.contact .bouton{
+	margin-top:30px;
+}
+/* PIED DE PAGE */
+footer{
+	padding:35px;
+	text-align:center;
+	background:#39332E;
+	color:white;
+	font-size:13px;
+	line-height:2;
+}
+/* ADAPTATION TELEPHONE */
+@media (max-width: 650px){
+	header{
+		flex-direction:column;
+		gap:20px;
+	}
+	nav{
+		flex-wrap:wrap;
+		justify-content:center;
+		gap:15px;
+	}
+	.section{
+		padding:60px 6%;
+	}
+}
+/* GALERIE DOLCE BELLEZZA */
+.realisations{
+	padding: 70px 20px;
+	text-align:center;
+	background-color: #F8F3ED;
+}
+.realisations h2,
+.tarifs h2{
+	color: #80634D;
+	letter-spacing:3px;
+	font-family:Georgia,serif;
+}
+.petit-titre{
+	color:B18B65;
+	letter-spacing:4px;
+	font-size:12px;
+}
+.description{
+	color:#80634D;
+	margin-bottom: 35px;
+}
+.galerie{
+	display:grid;
+	grid-template-columns:repeat(2,1fr);
+	gap:20px;
+	max-width:850px;
+	margin:auto;
+}
+.galerie img {
+	width:100%;
+	height:300px;
+	object-fit: cover;
+	border-radius:4px;
+}
+/* LOGO */
+.presentation{
+	padding:65px 20px;
+	text-align:center;
+	background-color:#FFFFFF;
+}
+.presentation img{
+	width:160xp;
+	height: auto;
+	margin-bottom:20px;
+}
+.prsentation h2{
+	color:#80634D;
+	letter-spacing:5px;
+}
+.presentation p{
+	color:#B18B65;
+	font-style: italic;
+}
+/* GRILLE TARIFAIRE */
+.tarifs{
+	background:#FFF8FA;
+	padding:60px 20px;
+	text-align:center;
+	color:#60444D;
+}
+.tarifs h2{
+	font-family:Georgia, serif;
+	font-size:32px;
+	margin-bottom:15px;
+}
+.sous-titre{
+	letter-spacing:5px;
+	color:#BD899B;
+	font-size:13px;
+}
+.description{
+	margin-bottom:35px;
+	line-height:1.7;
+}
+.cartes-tarifs{
+	max-width:550px;
+	margin:auto;
+	background:white;
+	padding:25px;
+	border:1px solid #E8CBD5;
+	border-radius:12px;
+}
+.ligne-tarifs{
+	display:flex;
+	justify-content:space-between;
+	padding:18px 5px;
+	border-bottom:1px solid #F0DEF5;
+	font-size:16px;
+}
+.ligne-tarifs strong{
+	color:#B4778C;
+}
+.promotion{
+	max-width:500px;
+	margin:30px auto;
+	padding:25px;
+	background:#F0DCE3;
+	border-radius:12px;
+}
+.promotion h3{
+	letter-spacing:3px;
+}
+.promotion p{
+	font-size:21px;
+	font-weight:bold;
+}
+.infos-tarifs{
+	margin-top:35px;
+	line-height:2;
+}
+.infos-tarifs h3{
+	letter-spacing:3px;
+}
+	
